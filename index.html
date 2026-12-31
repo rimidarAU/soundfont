@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=16">
 <script type="module" src="app.js?v=14"></script>
 </head>
 <body>
@@ -39,10 +39,10 @@
       </div>
       <div class="wave" id="wave">
         <canvas></canvas>
-        <button class="grip" data-at="a" role="slider" aria-label="Start"></button>
-        <button class="grip" data-at="b" role="slider" aria-label="End"></button>
-        <button class="grip loop" data-at="ls" role="slider" aria-label="Loop start"></button>
-        <button class="grip loop" data-at="le" role="slider" aria-label="Loop end"></button>
+        <button type="button" class="grip" data-at="a" role="slider" aria-valuenow="0" aria-label="Start"></button>
+        <button type="button" class="grip" data-at="b" role="slider" aria-valuenow="0" aria-label="End"></button>
+        <button type="button" class="grip loop" data-at="ls" role="slider" aria-valuenow="0" aria-label="Loop start"></button>
+        <button type="button" class="grip loop" data-at="le" role="slider" aria-valuenow="0" aria-label="Loop end"></button>
       </div>
       <div class="controls">
         <div class="field">
@@ -64,9 +64,9 @@
           <small>Repeats the marked part, so short sounds can hold long notes.</small>
         </div>
         <div class="field">
-          <label for="attack">Fade in <output id="attack-out"></output></label>
+          <label for="attack">Fade in <span id="attack-out"></span></label>
           <input type="range" id="attack" min="0" max="2" step="0.01" value="0">
-          <label for="release">Fade out <output id="release-out"></output></label>
+          <label for="release">Fade out <span id="release-out"></span></label>
           <input type="range" id="release" min="0" max="3" step="0.01" value="0.15">
         </div>
       </div>

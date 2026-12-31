@@ -45,7 +45,7 @@ header p { max-width: 62ch; margin-top: 16px; font-size: 18px; line-height: 1.4;
 .field { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; border: 0; }
 .field > label, legend { display: flex; justify-content: space-between; padding: 0; font-weight: 700; }
 legend { margin-bottom: 6px; }
-output { color: var(--soft); font-weight: 400; font-variant-numeric: tabular-nums; }
+output, #attack-out, #release-out { color: var(--soft); font-weight: 400; font-variant-numeric: tabular-nums; }
 small { font-size: 14px; line-height: 1.4; color: var(--soft); }
 /* Drawn here, because some browsers keep their own pale menu background, which hides the text. */
 select { appearance: none; -webkit-appearance: none; min-height: 44px; padding: 6px 34px 6px 12px; border: 0; border-radius: 8px; color: var(--key); width: 100%; text-overflow: ellipsis;
